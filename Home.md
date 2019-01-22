@@ -15,3 +15,5 @@ This is when you CAN connect to the internet and load pages, but they're slow. I
 
     e. Connected by Ethernet to the router (at Cloyne) - e.g. ssh to `server3` and run it from there so you don't have to physically move
 3. Debug the link where the speed changed a lot.
+
+Kingman: see https://github.com/cloyne/network/issues/118
