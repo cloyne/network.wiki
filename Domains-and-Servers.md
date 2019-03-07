@@ -1,3 +1,17 @@
+## Domain names
+
+Cloyne owns the following domain names:
+
+* `cloyne.org`
+* `cloyne.net`
+* `savecloyne.com`
+
+In the past, `cloyne.net` was used for things accessible only inside the local network, and `cloyne.org` for thing accessible publicly, but that lead to the confusion by members. So now we are using `cloyne.org` for everything and `cloyne.net` is just a redirect to `cloyne.org` for things which were before there.
+
+To configure DNS entries for domain names, one has to just edit [configuration files in our Docker image](https://github.com/cloyne/docker-powerdns-master/tree/master/etc/powerdns/bind). Configuration for reverse DNS entries for our public IP range is available there as well. Once configuration is changed, Docker image is automatically rebuild [by Docker Hub](https://hub.docker.com/r/cloyne/powerdns-master/). And after that it is only necessary to push the new image to server2. server1 will automatically pull new changes from server2.
+
+## Servers
+
 All servers are by itself just Docker hosts and no real functionality runs directly on hosts. All functionality is packed in Docker images which we run on servers.
 
 To configure Docker images which run on servers we use orchestration tool [Salt](https://saltstack.com/). Configuration
@@ -15,7 +29,7 @@ To be able to run the `state.highstate` command one has to add their public SSH 
 
 Running Ubuntu LTS distribution as a host for Docker images. Services:
 
- * Secondary DNS server (using [cloyne/powerdns-slave](https://github.com/cloyne/docker-powerdns-slave) Docker image)
+ * Secondary DNS server (using [cloyne/powerdns-secondary](https://github.com/cloyne/docker-powerdns-secondary) Docker image)
 
 Partitions:
 
