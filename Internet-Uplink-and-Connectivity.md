@@ -23,7 +23,7 @@ Through [Hurricane Electric](https://he.net/).
 
 Bandwidth limit is 100 Mbit/s.
 
-## HE router
+### HE router
 
     External IP:       64.62.133.41
     Netmask:           255.255.255.248 (/29)
@@ -32,7 +32,7 @@ Bandwidth limit is 100 Mbit/s.
 
 It is a [Mikrotik RouterBoard 2011UiAS-RM](http://routerboard.com/RB2011UiAS-RM).
 
-## Main router
+### Main router
 
     External IP:       64.62.133.42
     Internal IP:       10.20.32.1
@@ -41,28 +41,6 @@ It is a [Mikrotik RouterBoard 2011UiAS-RM](http://routerboard.com/RB2011UiAS-RM)
     DHCP client range: 10.20.32.100 - 10.20.35.190 (859 addresses)
 
 It is a [Mikrotik RouterBoard 450G](http://routerboard.com/RB450G).
-
-## Printers
-
-### printer1 (Brother MFC-9330CDW) ###
-
-    Internal IP:  10.20.32.90
-    Hostname:     printer1.cloyne.org
-    Location:     Pool/Mail room
-    Wired MAC:    30:05:5C:A8:CD:68
-    Wireless MAC: 44-1c-a8-38-ea-2b
-
-### label printer (Brother QL-710W) ###
-
-    Internal IP: 10.20.32.91
-    MAC:         00:80:92:CF:09:B1
-
-### Makerspace printer (Canon MX870) ###
-
-    Internal IP: 10.20.32.92
-    Hostname:    printer2.cloyne.org
-    Location:    W0B (Makerspace)
-    MAC:         00:1E:8F:98:3B:1E
 
 ## APs
 
@@ -120,3 +98,47 @@ We use Dlink Smart Console Utility to manage IP allocations of switches. Switche
  * [10.20.35.212](http://10.20.35.212) – Kingman-Cloyne, 24:A4:3C:BE:4E:A0 (temporary moved from 10.20.99.210 until Kingman gets its own router)
  * [10.20.35.240](http://10.20.35.240) – Cloyne-Euclid KORUZA, B8:27:EB:7A:6A:BB
  * [10.20.35.241](http://10.20.35.241) – Euclid-Cloyne KORUZA, B8:27:EB:23:21:E7
+
+
+## Servers ##
+
+### server1 ###
+    External IP: 64.62.133.43 (eth0)
+    Hostname:    server1.cloyne.org
+    Login:       username cloyne + sudo su for root 
+
+### server2 ###
+    External IP: 64.62.133.44 (eth0)
+    Hostname:    server2.cloyne.org
+    Internal IP: 10.20.32.10 (eth1)
+    Login:       username cloyne + sudo su for root 
+
+### server3 ###
+
+    External IP: 64.62.133.45 (p1p1)
+    Hostname:    server3.cloyne.org
+    Internal IP: 10.20.32.11 (p1p2)
+    Internal IP: 172.16.0.103 (p1p3)
+    Login:       username cloyne + sudo su for root 
+
+## Printers
+
+### printer1 (Brother MFC-9330CDW) ###
+
+    Internal IP:  10.20.32.90
+    Hostname:     printer1.cloyne.org
+    Location:     Pool/Mail room
+    Wired MAC:    30:05:5C:A8:CD:68
+    Wireless MAC: 44-1c-a8-38-ea-2b
+
+### label printer (Brother QL-710W) ###
+
+    Internal IP: 10.20.32.91
+    MAC:         00:80:92:CF:09:B1
+
+### Makerspace printer (Canon MX870) ###
+
+    Internal IP: 10.20.32.92
+    Hostname:    printer2.cloyne.org
+    Location:    W0B (Makerspace)
+    MAC:         00:1E:8F:98:3B:1E
