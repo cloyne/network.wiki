@@ -1,3 +1,13 @@
+* [Internet Uplink](#internet-uplink)
+  * [HE router](#he-router)
+  * [HE router](#main-router)
+* [APs](#aps)
+  * [Kingman](#kingman) (outdated)
+  * [Other](#other)
+* [Switches](#switches)
+* [Mesh](#mesh)
+* [Servers and Printers](#servers-and-printers)
+
 ## Internet uplink
 
 Through [Hurricane Electric](https://he.net/).
@@ -99,46 +109,16 @@ We use Dlink Smart Console Utility to manage IP allocations of switches. Switche
  * [10.20.35.240](http://10.20.35.240) – Cloyne-Euclid KORUZA, B8:27:EB:7A:6A:BB
  * [10.20.35.241](http://10.20.35.241) – Euclid-Cloyne KORUZA, B8:27:EB:23:21:E7
 
+## Servers and Printers ##
+For more information, see [[Servers |Domains and Servers]] and [[Printer]] pages.
 
-## Servers ##
+Device   | Internal IP        | External IP          | Hostname            | Other
+---------|--------------------|----------------------|---------------------|------
+server1  |                    | 64.62.133.43 (eth0)  | server1.cloyne.org  | 
+server2  | 10.20.32.10 (eth1) | 64.62.133.44 (eth0)  | server2.cloyne.org  | 
+server3  | 10.20.32.11 (p1p2) | 64.62.133.45 (p1p1)  | server3.cloyne.org  | 172.16.0.103 (p1p3).
+printer1 | 10.20.32.90        |                      | [printer1.cloyne.org](printer1.cloyne.org) | TODO: add info for new printer Spring 2019
+label printer (Brother QL-710W) | 10.20.32.91   | | | MAC 00:80:92:CF:09:B1
+Makerspace printer (Canon MX870) | 10.20.32.92 | | [printer2.cloyne.org](printer2.cloyne.org) | In W0B. MAC 00:1E:8F:98:3B:1E
 
-### server1 ###
-    External IP: 64.62.133.43 (eth0)
-    Hostname:    server1.cloyne.org
-    Login:       username cloyne + sudo su for root 
-
-### server2 ###
-    External IP: 64.62.133.44 (eth0)
-    Hostname:    server2.cloyne.org
-    Internal IP: 10.20.32.10 (eth1)
-    Login:       username cloyne + sudo su for root 
-
-### server3 ###
-
-    External IP: 64.62.133.45 (p1p1)
-    Hostname:    server3.cloyne.org
-    Internal IP: 10.20.32.11 (p1p2)
-    Internal IP: 172.16.0.103 (p1p3)
-    Login:       username cloyne + sudo su for root 
-
-## Printers
-
-### printer1 (Brother MFC-9330CDW) ###
-
-    Internal IP:  10.20.32.90
-    Hostname:     printer1.cloyne.org
-    Location:     Pool/Mail room
-    Wired MAC:    30:05:5C:A8:CD:68
-    Wireless MAC: 44-1c-a8-38-ea-2b
-
-### label printer (Brother QL-710W) ###
-
-    Internal IP: 10.20.32.91
-    MAC:         00:80:92:CF:09:B1
-
-### Makerspace printer (Canon MX870) ###
-
-    Internal IP: 10.20.32.92
-    Hostname:    printer2.cloyne.org
-    Location:    W0B (Makerspace)
-    MAC:         00:1E:8F:98:3B:1E
+For all servers: username cloyne + sudo su for root 
