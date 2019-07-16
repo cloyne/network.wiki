@@ -1,4 +1,4 @@
-*Netmask*: The number of bits, starting from the left, that stay fixed within a particular range. For example, Cloyne's DHCP server assigns addresses in the range 10.20.32.100 to 10.20.35.190. The netmask is here is 22, or 255.255.229.0. In binary, that's
+**Netmask**: The number of bits, starting from the left, that stay fixed within a particular range. For example, Cloyne's DHCP server assigns addresses in the range 10.20.32.100 to 10.20.35.190. The netmask is here is 22, or 255.255.229.0. In binary, that's
 
     10.20.32.100 = 00001010.00010100.00100000.01100100
     10.20.35.255 = 00001010.00010100.00100011.10111110
