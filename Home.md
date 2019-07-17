@@ -9,7 +9,7 @@ This is when you CAN connect to the internet and load pages, but they're slow. I
 
     b. Connected by ethernet port in someone's room (or by ssh to a connected server - `toadserver` at Kingman or `server3` at Cloyne)
 
-    c. Connected by ethernet to the switch (the nearest one - Kingman or wherever the issue is Cloyne). Note: Kingman does not currently have its own router, because we got to this step and found that the router was causing a 3x slowdown. 
+    c. Connected by ethernet to the switch (the nearest one - Kingman or wherever the issue is Cloyne).
 
     d. If you're at Kingman: Repeat a-c but at Cloyne. If this makes the difference, it's probably the Kingman-Cloyne antenna - try power cycling it (unplug for 30 seconds/plug it back in).
 
