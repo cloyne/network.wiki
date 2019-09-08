@@ -7,7 +7,12 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "Home.md",
+      "Glossary.md",
+      "Internet-Uplink-and-LAN.md",
+      "Printer.md",
+      "Domains-and-Servers.md",
+      "Basic-Network-Tools.md"
     ]
   },
   "separator": ":-",
