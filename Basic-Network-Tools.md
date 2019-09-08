@@ -1,8 +1,9 @@
 This is an intro to some of the diagnostic tools that other documentation will refer to.
 
-### Setting a static IP
+## Setting a static IP
 This is useful for debugging routers, and specific links to existing static IPs.
 
+### Ubuntu
 On Ubuntu, you can do this by going to control center -> network connections,
 selecting the current ethernet connection, clicking the gear, then going to the
 IPv4 settings tab.
@@ -15,3 +16,6 @@ IPv4 settings tab.
    | 192.168.102.5 | 16      | 192.168.102.1 |
 
 3. Where it says `DNS servers`, put either `216.218.196.2` (HE's DNS server) or`8.8.8.8` (Google's public DNS server).
+
+### Windows
+This guide can do it better than I can -Will https://pureinfotech.com/set-static-ip-address-windows-10/

@@ -8,9 +8,8 @@
     "exclude": [],
     "order": [
       "Cloyne's-Setup.md",
-      "Glossary.md",
-      "Domains-and-Servers.md",
-      "Basic-Network-Tools.md"
+      "Basic-Network-Tools.md",
+      "Glossary.md"
     ]
   },
   "separator": ":-",
