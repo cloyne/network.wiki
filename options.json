@@ -7,9 +7,7 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Cloyne's-Setup.md",
-      "Basic-Network-Tools.md",
-      "Glossary.md"
+      "Home.md"
     ]
   },
   "separator": ":-",

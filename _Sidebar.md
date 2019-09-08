@@ -1,9 +1,10 @@
-  * [Cloyne's Setup](./Cloyne's-Setup)
+  * [Home](./Home)
+  * [Basic Network Tools](./Basic-Network-Tools)
+  * Cloyne's Setup
     * [Domains and Servers](./Cloyne's-Setup%3A-Domains-and-Servers)
     * [Internet Uplink and LAN](./Cloyne's-Setup%3A-Internet-Uplink-and-LAN)
     * [Printer](./Cloyne's-Setup%3A-Printer)
     * [Web Apps](./Cloyne's-Setup%3A-Web-Apps)
-  * [Basic Network Tools](./Basic-Network-Tools)
   * [Glossary](./Glossary)
 
 
