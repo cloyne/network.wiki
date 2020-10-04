@@ -1,3 +1,12 @@
+## Current Printer Info (Fall 2020)
+
+### printer1 (Xerox VersaLink B405) ###
+
+    Internal IP:  10.20.32.90
+    Hostname:     printer1.cloyne.org
+    Location:     Pool/Mail room
+    MAC:    9c:93:4e:6a:56:93
+
 ## Old Printer Info (last updated Fall 2016)
 
 ### printer1 (Brother MFC-9330CDW) ###
