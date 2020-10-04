@@ -5,7 +5,7 @@
     Internal IP:  10.20.32.90
     Hostname:     printer1.cloyne.org
     Location:     Pool/Mail room
-    MAC:    9c:93:4e:6a:56:93
+    MAC:          9c:93:4e:6a:56:93
 
 ## Old Printer Info (last updated Fall 2016)
 
