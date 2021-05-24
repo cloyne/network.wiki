@@ -18,7 +18,7 @@ There are a lot of moving parts. Go through them one by one.
 2. While connected to the house wifi, can you ping `10.20.32.1`?
    - If yes, the router works. Hooray! 
 
-After trying that, contact the current clonm@bsc.coop with the results. If they can't help, contact Mitar.
+After trying that, contact the current clonm@bsc.coop with the results. If they can't help, contact Ellie or Mitar.
 
 # Slow Internet (Housewide)
 This is when you CAN connect to the internet and load pages, but they're slow. If there's NO connection to the internet, different steps are needed.
