@@ -3,12 +3,13 @@
 Cloyne owns the following domain names:
 
 * `cloyne.org`
-* `cloyne.net`
 * `savecloyne.com`
 
-In the past, `cloyne.net` was used for things accessible only inside the local network, and `cloyne.org` for thing accessible publicly, but that lead to the confusion by members. So now we are using `cloyne.org` for everything and `cloyne.net` is just a redirect to `cloyne.org` for things which were before there.
+In the past, `cloyne.net` was used for things accessible only inside the local network, and `cloyne.org` for thing accessible publicly, but that lead to the confusion by members. So now we are using `cloyne.org` for everything and `cloyne.net` was just a redirect to `cloyne.org` for things which were before there. In Spring 2022, `cloyne.net` was allowed to expire.
 
-To configure DNS entries for domain names, one has to just edit [configuration files in our Docker image](https://github.com/cloyne/docker-powerdns-master/tree/master/etc/powerdns/bind). Configuration for reverse DNS entries for our public IP range is available there as well. Once configuration is changed, Docker image is automatically rebuild [by Docker Hub](https://hub.docker.com/r/cloyne/powerdns-master/). And after that it is only necessary to push the new image to server2. server1 will automatically pull new changes from server2.
+To configure DNS entries for domain names, one has to just edit the settings in the namecheap interface. We previously ran our own DNS servers, and [configuration files in our Docker image](https://github.com/cloyne/docker-powerdns-master/tree/master/etc/powerdns/bind) can be found there from before we switched to Sonic. 
+
+In general, once a docker image configuration is changed on github, the Docker image should be automatically rebuilt by GitHub and pushed [to Docker Hub](https://hub.docker.com/r/cloyne/). After that, it is only necessary to push the new image to server2 via [salt](https://github.com/cloyne/servers).
 
 ## Servers
 
@@ -23,7 +24,7 @@ To be able to run the `state.highstate` command one has to add their public SSH 
 
 ## server1 ##
 
-    External IP: 64.62.133.43 (eth0)
+    Internal IP: 192.168.88.11 (eth0)
     Hostname:    server1.cloyne.org
     Login:       username cloyne + sudo su for root 
 
@@ -37,9 +38,8 @@ Partitions:
 
 ## server2 ##
 
-    External IP: 64.62.133.44 (eth0)
     Hostname:    server2.cloyne.org
-    Internal IP: 10.20.32.10 (eth1)
+    Internal IP: 192.168.88.12 (eth1)
     Login:       username cloyne + sudo su for root 
 
 Running Ubuntu LTS distribution as a host for Docker images. Services:
@@ -74,16 +74,16 @@ md0 : active raid1 sdc[0] sdd[1]
 
 ## server3 ##
 
-    External IP: 64.62.133.45 (p1p1)
     Hostname:    server3.cloyne.org
-    Internal IP: 10.20.32.11 (p1p2)
-    Internal IP: 172.16.0.103 (p1p3)
+    Internal IP: 192.168.88.13 (p1p1)
     Login:       username cloyne + sudo su for root 
 
 Running Ubuntu LTS distribution as a host for Docker images. It contains 8 x 3 TB hard drives, 6 x 750 GB drives, configured in pairs into RAID-1, combined into a 13 TB LVM volume. Services:
 
- * [ownCloud](https://owncloud.org/) (using [cloyne/owncloud](https://github.com/cloyne/owncloud) Docker image)
- * local [iperf server](https://iperf.fr/) (using [tozd/iperf](https://github.com/tozd/iperf) Docker image)
+ * [Rocket.Chat](https://rocket.chat) (using [cloyne/rocketchat](https://github.com/cloyne/docker-rocketchat) Docker image)
+ * Minecraft server (using [cloyne/minecraft](https://github.com/cloyne/docker-minecraft) Docker image)
+ * [ownCloud](https://owncloud.org/) (using [cloyne/owncloud](https://github.com/cloyne/docker-owncloud) Docker image)
+ * local [iperf server](https://iperf.fr/) (using [tozd/iperf](https://github.com/tozd/docker-iperf) Docker image)
  * [nodewatcher](http://nodewatcher.net/) (TODO)
 
 One hard drive bay (8) is currently empty because of a failed hard drive. Its mirror (`/dev/sdg1`, bay 5, 750 GB) can be used as a replacement for some other drive when needed.
